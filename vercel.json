@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/artikel/:slug",  
+      "destination": "/artikel/:slug.html"  
+    }
+  ]
+}
